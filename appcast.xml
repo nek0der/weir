@@ -3,15 +3,15 @@
     <channel>
         <title>Weir</title>
         <item>
-            <title>0.1.19</title>
-            <pubDate>Sun, 08 Nov 2026 11:48:00 +0000</pubDate>
+            <title>0.1.20</title>
+            <pubDate>Sun, 29 Nov 2026 02:52:56 +0000</pubDate>
             <link>https://github.com/nek0der/weir</link>
-            <sparkle:version>0.1.19</sparkle:version>
-            <sparkle:shortVersionString>0.1.19</sparkle:shortVersionString>
+            <sparkle:version>0.1.20</sparkle:version>
+            <sparkle:shortVersionString>0.1.20</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <sparkle:releaseNotesLink>https://nek0der.github.io/weir/Weir-0.1.19.md</sparkle:releaseNotesLink>
-            <enclosure url="https://github.com/nek0der/weir/releases/download/v0.1.19/Weir-0.1.19.dmg" length="21918534" type="application/octet-stream" sparkle:edSignature="HhnJxY2xncR8i50zljm+KVjOc8OPy8BeOZbPLh7PkL9PKmNu14WlUu6yozsgAyVwvOJt0XoN7sB52acm0gK0DA=="/>
+            <sparkle:releaseNotesLink>https://nek0der.github.io/weir/Weir-0.1.20.md</sparkle:releaseNotesLink>
+            <enclosure url="https://github.com/nek0der/weir/releases/download/v0.1.20/Weir-0.1.20.dmg" length="22247221" type="application/octet-stream" sparkle:edSignature="ABDOW9RxwnB30YgpHqYu22vXx1siD7z/jk1zHwHbdpOP4G/ffJ+GZdrihWjT8o9Xfpm3G6NEf1MUU3d9dx6ZAA=="/>
         </item>
     </channel>
 </rss>
