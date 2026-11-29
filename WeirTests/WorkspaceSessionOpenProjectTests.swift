@@ -117,7 +117,11 @@ struct WorkspaceSessionOpenProjectTests {
     /// The palette lists only recent projects that are not open, so its
     /// row always takes the new-project path that used to leave the user
     /// without a tab.
-    @Test func paletteOpenRecentProject_followsTheSharedFlow() async throws {
+    /// The row starts `openProject(at:)` in a task it does not hand back,
+    /// and that flow runs Git, so the test waits on the selection changing
+    /// rather than on a clock a loaded runner can outlast.
+    @Test(.timeLimit(.minutes(1)))
+    func paletteOpenRecentProject_followsTheSharedFlow() async throws {
         try await withTempDir { dir in
             let folder = dir.appendingPathComponent("recent", isDirectory: true)
             try FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
@@ -137,7 +141,7 @@ struct WorkspaceSessionOpenProjectTests {
                 window: session.primaryWindowID,
                 settingsOpener: SettingsOpenerRecorder().opener
             )
-            await pollUntil(timeout: .seconds(10), interval: .milliseconds(20)) {
+            await untilObserved {
                 guard let project = session.projects.first else { return false }
                 return session.primarySelection.activeContainerID == .project(project.id)
                     && session.primarySelection.activeTabID != nil
